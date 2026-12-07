@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abusaleh009.github.io/AbuSaleh.IE/sitemap.xml
